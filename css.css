@@ -1,0 +1,177 @@
+/* ==========================
+   PORTFOLIO WEBSITE — CSS FILE
+   Theme: GREEN — BUSINESS STYLE 💼🌿
+   (Clean, professional, modern)
+========================== */
+
+/* -------- GLOBAL RESET -------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Soft light background */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  color: #0f172a;
+  background: linear-gradient(120deg, #ecfdf5, #f0fdfa, #f9fafb);
+}
+
+/* -------- HEADER -------- */
+.header {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 10px;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #047857;   /* deep business green */
+  letter-spacing: .5px;
+}
+
+.nav a {
+  margin-left: 18px;
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  transition: color .2s, transform .2s;
+}
+
+.nav a:hover {
+  color: #059669;
+  transform: translateY(-3px);
+}
+
+/* -------- HERO SECTION -------- */
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px);} 
+  to   { opacity: 1; transform: translateY(0);} 
+}
+
+.hero-text {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+/* Green highlight */
+.highlight {
+  color: #059669;
+}
+
+/* Business style button */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: linear-gradient(140deg,#10b981,#047857);
+  color: white;
+  text-decoration: none;
+  margin-top: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .25s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 25px rgba(4,120,87,.25);
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.1);
+}
+
+/* -------- SECTIONS -------- */
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+.section h3 {
+  color: #064e3b;
+  font-size: 24px;
+}
+
+/* -------- PROJECT CARDS -------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(180deg,#ffffff,#f0fdf4);
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid #d1fae5;
+  box-shadow: 0 12px 25px rgba(0,0,0,.05);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 28px 50px rgba(0,0,0,.12);
+}
+
+/* -------- FORM -------- */
+.form input,
+.form textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #bbf7d0;
+  transition: border .2s, box-shadow .2s;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border: 1px solid #10b981;
+  box-shadow: 0 0 0 3px rgba(16,185,129,.25);
+}
+
+/* -------- FOOTER -------- */
+.footer {
+  text-align: center;
+  padding: 25px;
+  color: #065f46;
+}
+
+/* -------- RESPONSIVE -------- */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
